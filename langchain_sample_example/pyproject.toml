@@ -1,0 +1,19 @@
+[project]
+name = "langchain-sample-example"
+version = "0.1.0"
+description = "LangChain tool-calling client for MCP sample server"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=0.3.27",
+    "langchain-mcp-adapters>=0.1.9",
+    "langchain-openai>=0.3.0",
+    "mcp>=1.27.0",
+]
+
+[project.scripts]
+langchain-sample-client = "langchain_sample_example.client:run"
+
+[build-system]
+requires = ["uv_build>=0.8.0,<0.9.0"]
+build-backend = "uv_build"
