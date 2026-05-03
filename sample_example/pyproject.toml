@@ -8,12 +8,20 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
+    "httpx>=0.28.1",
     "mcp>=1.27.0",
 ]
 
 [project.scripts]
 sample-example = "sample_example.server:run"
 sample-client = "sample_example.client:run"
+sample-agents-sdk-demo = "sample_example.agents_sdk.demo:run"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.4.2",
+    "pytest-asyncio>=1.2.0",
+]
 
 [build-system]
 requires = ["uv_build>=0.11.7,<0.12.0"]
